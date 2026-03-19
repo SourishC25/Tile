@@ -1,0 +1,5 @@
+{
+  "name": "TileVision",
+  "description": "Professional Floor Visualizer MVP for the tiles industry. Upload a room photo, select or upload a tile, and see it applied to the floor with a 360 VR view option.",
+  "requestFramePermissions": []
+}
