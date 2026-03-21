@@ -4,12 +4,12 @@ import { motion, AnimatePresence } from 'motion/react';
 import { Pannellum } from 'pannellum-react';
 
 // Import asset images
-import bedroom2d from '../assets/bedroom-2d.png';
-import bedroom3d from '../assets/bedroom-3d.png';
-import office2d from '../assets/office-2d.png';
-import office3d from '../assets/office-3d.png';
-import bathroom2d from '../assets/bathroom-2d.png';
-import bathroom3d from '../assets/bathroom-3d.png';
+import bedroom2d from '../assets/bedroom-2d.webp';
+import bedroom3d from '../assets/bedroom-3d.webp';
+import office2d from '../assets/office-2d.webp';
+import office3d from '../assets/office-3d.webp';
+import bathroom2d from '../assets/bathroom-2d.webp';
+import bathroom3d from '../assets/bathroom-3d.webp';
 
 // Known prefixes and their corresponding asset images
 const PRESET_RESULTS: Record<string, { image2d: string; image3d: string }> = {
@@ -236,7 +236,7 @@ export default function App() {
                   <Upload className="w-4 h-4" />
                 </div>
                 <span className="text-sm font-medium text-neutral-900">Upload Environment</span>
-                <span className="text-[10px] uppercase tracking-wider opacity-60">Standard Photo or 360° Panorama</span>
+                <span className="text-[10px] uppercase tracking-wider opacity-60">Upload your room image</span>
               </div>
             )}
           </div>
